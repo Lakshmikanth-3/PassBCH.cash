@@ -9,6 +9,6 @@
     "@xo-cash/state": "^0.0.6",
     "@xo-cash/templates": "^0.0.12",
     "@xo-cash/types": "^0.0.9",
-    "@xo-cash/utils": "^0.0.12"
+    "@xo-cash/utils": "^0.0.13"
   }
 }
